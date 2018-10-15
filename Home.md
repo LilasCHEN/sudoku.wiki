@@ -25,7 +25,7 @@ All games have been tested and checked by all possible means, that’s why each 
 There are six difficulty levels in our game - Beginner Easy, Medium, Hard, Expert and Guru. Tap NEW GAME in the top left corner to start a new game and then select the difficulty level you want.
 
 ## I don't understand how Hints work. Can you explain?
-To use Hints you have to select an empty cell you want to solve, tap the Hint button and the correct number will be revealed. You can't use hint for pre-filled cells. You can also use hint for cells you filled but it gives the correct answer whereas your number may be wrong or correct.
+To use Hints you have to select an empty cell you want to solve, tap the Hint button and the correct number will be revealed. 
 
 ## How do I turn off sound effects?
 To turn off sound effects: in the app tap Setting(Gear) icon in the top right corner - tap Settings - turn off Sounds Effects. Or you can switch to silent mode by using the Ring/Silent toggle located on the edge of your device.
